@@ -1,0 +1,38 @@
+/* VEILWARDEN v6 — page chrome around the canvas. The game itself is
+   drawn on the canvas; this sheet only centers it on a deep-space
+   background and keeps the control hint legible. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04050c;
+  color: #dfe6ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  border: 1px solid #2a3358;
+  border-radius: 6px;
+  background: #070a1c;
+  box-shadow: 0 0 60px rgba(79, 195, 255, 0.12), 0 0 24px rgba(0, 0, 0, 0.6);
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #9aa5d6;
+  text-align: center;
+}
